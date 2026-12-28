@@ -1,0 +1,5 @@
+[preload  storage="./data/bgimage/rouka.jpg"  ]
+[preload  storage="./data/bgimage/haikei/annnaininn.png"  ]
+[preload  storage="./data/bgimage/haikei/maigo.png"  ]
+[preload  storage="./data/bgimage/haikei/nazo.png"  ]
+[return]
